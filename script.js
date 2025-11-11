@@ -9,7 +9,7 @@ btn.addEventListener("click",function(){
     const newTask = document.createElement("li");
     newTask.textContent = task;
     const deleteBtn = document.createElement("button");
-    deleteBtn.textContent ="X";
+    deleteBtn.textContent =" X ";
     deleteBtn.classList.add("delete"); // a class to the button 
     newTask.appendChild(deleteBtn);
     taskList.appendChild(newTask);
